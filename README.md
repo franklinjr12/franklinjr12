@@ -1,13 +1,14 @@
 ### Franklin Tavares portifolio
 
 # Profession
-I'm a electrical engineer ⚡ 
+I'm an electrical engineer but I work mostly with sofware ⚡ 
 
 # Technollogies
-I work mainly with C++ and backend services also use Golang & Python, but I already worked with Ruby, Java and Javascript  💻
+My favorite programming language is C++ but on my day to day I use Go, Ruby, Javascript and Python for some tools 💻
 
-# Hobies
-As expected I do coding on my free time, mostly some IoT and game development stuff, but I also enjoy a lot playing games and martial arts
+# Hobbies
+I'm that type of person that does software projects in the free time, mostly game development with Godot and launched a game called [Beach Volleyball VR](https://arcanestudio.dev.br/beachvolleyballvr/)
+but also some other projects like an app to find people to [play volleyball](https://borajogar.hobbyserver.com.br/) and as you can see I play volleyball in real life
 
 Feel free to connect with me on Linkedin
 
